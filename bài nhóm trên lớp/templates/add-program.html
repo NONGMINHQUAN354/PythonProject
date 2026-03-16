@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Thêm chương trình</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+
+</head>
+
+<body>
+
+<header>
+<h1>THÊM CHƯƠNG TRÌNH</h1>
+</header>
+
+<div class="container">
+
+<form>
+
+<label>Tên chương trình</label>
+<br>
+<input type="text">
+<br><br>
+
+<label>Mã ngành</label>
+<br>
+<input type="text">
+<br><br>
+
+<label>Lĩnh vực</label>
+<br>
+<input type="text">
+<br><br>
+
+<label>Chỉ tiêu</label>
+<br>
+<input type="number">
+<br><br>
+
+<label>Đơn vị quản lý</label>
+
+<br>
+
+<select>
+
+<option>Khoa CNTT</option>
+<option>Khoa Kinh tế</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">
+Lưu
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

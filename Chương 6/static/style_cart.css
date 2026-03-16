@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin: 0;
+}
+
+/* Title */
+.title {
+    font-size: 48px;
+    margin-top: 40px;
+    color: #333;
+}
+
+/* Search Form */
+.search-form {
+    margin-top: 30px;
+}
+
+.search-form input {
+    width: 400px;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.search-form button {
+    padding: 12px 25px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Search Text */
+.search-text {
+    margin-top: 25px;
+    font-size: 22px;
+}
+
+/* Table */
+table.cart {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.cart th {
+    padding: 15px;
+    font-size: 20px;
+    background-color: #eaeaea;
+}
+
+.cart td {
+    padding: 20px;
+    font-size: 18px;
+}
+
+/* Cart Form */
+.cart-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-form input[type="number"] {
+    width: 70px;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.cart-form button {
+    padding: 10px 25px;
+    font-size: 18px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cart-form button:hover {
+    background-color: #0d47a1;
+}

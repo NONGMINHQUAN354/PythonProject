@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tìm kiếm chương trình đào tạo</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>HỆ THỐNG QUẢN LÝ CHƯƠNG TRÌNH ĐÀO TẠO</h1>
+
+<a href="/login" class="login-btn">
+Login
+</a>
+
+</header>
+
+<div class="container">
+
+<h2>Tìm kiếm chương trình</h2>
+
+<input type="text" id="searchInput"
+placeholder="Nhập tên ngành, mã ngành, lĩnh vực...">
+
+<button onclick="searchProgram()">Tìm kiếm</button>
+
+<table>
+
+<thead>
+<tr>
+<th>Mã ngành</th>
+<th>Tên chương trình</th>
+<th>Lĩnh vực</th>
+<th>Chỉ tiêu</th>
+<th>Đơn vị</th>
+<th>Chi tiết</th>
+</tr>
+</thead>
+
+<tbody id="programTable">
+
+<tr>
+<td>7480201</td>
+<td>Công nghệ thông tin</td>
+<td>Công nghệ</td>
+<td>200</td>
+<td>Khoa CNTT</td>
+<td>
+<a href="program-detail.html">Xem</a>
+</td>
+</tr>
+
+<tr>
+<td>7340101</td>
+<td>Quản trị kinh doanh</td>
+<td>Kinh tế</td>
+<td>180</td>
+<td>Khoa QTKD</td>
+<td>
+<a href="program-detail.html">Xem</a>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/search.js') }}"></script>
+
+</body>
+</html>

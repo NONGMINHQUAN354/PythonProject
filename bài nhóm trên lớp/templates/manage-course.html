@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Quản lý học phần</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+
+</head>
+
+<body>
+
+<header>
+<h1>QUẢN LÝ HỌC PHẦN</h1>
+</header>
+
+<div class="container">
+
+<h2>Thêm học phần</h2>
+
+<input type="text" placeholder="Tên học phần">
+
+<input type="text" placeholder="Mã học phần">
+
+<input type="number" placeholder="Số tín chỉ">
+
+<button>Thêm</button>
+
+<h2>Danh sách học phần</h2>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Tên học phần</th>
+<th>Mã</th>
+<th>Tín chỉ</th>
+<th>Xóa</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Cơ sở dữ liệu</td>
+<td>IT2102</td>
+<td>3</td>
+<td>
+<button>Xóa</button>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

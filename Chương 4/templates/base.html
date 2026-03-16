@@ -1,0 +1,87 @@
+<!-- my_flask_app/templates/base.html -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flask Blueprint Demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="{{ url_for('index') }}">My Flask App</a>
+      <div class="collapse navbar-collapse show">
+
+  <!-- MENU BÊN TRÁI -->
+  <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+    <li class="nav-item">
+      <a class="nav-link" href="{{ url_for('index') }}">Trang chủ</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="{{ url_for('articles.article_list') }}">Bài viết</a>
+    </li>
+  </ul>
+
+  <form class="d-flex me-3" method="get"
+      action="{{ url_for('articles.article_list') }}">
+  <input
+    class="form-control form-control-sm me-2"
+    type="search"
+    name="q"
+    placeholder="Tìm bài viết..."
+    value="{{ keyword | default('') }}"
+  >
+  <button class="btn btn-outline-secondary btn-sm" type="submit">
+    Search
+  </button>
+</form>
+
+  <!-- LOGIN / USER BÊN PHẢI -->
+  <ul class="navbar-nav mb-2 mb-lg-0">
+    {% if session.get('ss_username') %}
+      <li class="nav-item">
+        <span class="navbar-text me-2">
+          Xin chào, <strong>{{ session['ss_username'] }}</strong>
+        </span>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-danger" href="{{ url_for('auth.logout') }}">Logout</a>
+      </li>
+    {% else %}
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('auth.login') }}">Đăng nhập</a>
+      </li>
+    {% endif %}
+  </ul>
+
+</div>
+
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="mb-3">
+          {% for category, message in messages %}
+            <div class="alert alert-{{ category }} mb-2" role="alert">{{ message }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+
+    {% block content %}
+
+    {% endblock %}
+
+  </main>
+
+  <footer class="border-top">
+    <div class="container small py-3 text-muted">
+      Ví dụ Flask Blueprint • Tổ chức mô-đun, tái sử dụng, namespacing, dễ kiểm thử.
+    </div>
+  </footer>
+</body>
+</html>

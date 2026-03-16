@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Quản trị chương trình</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+
+</head>
+
+<body>
+
+<header>
+<h1>QUẢN TRỊ CHƯƠNG TRÌNH</h1>
+</header>
+
+<div class="container">
+
+<a href="add-program.html">
+<button>Thêm chương trình</button>
+</a>
+
+<a href="/logout">
+<button>Logout</button>
+</a>
+
+<table  id="programTable">
+
+<tr>
+<th>ID</th>
+<th>Tên chương trình</th>
+<th>Mã ngành</th>
+<th>Chỉnh sửa</th>
+<th>Xóa</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Công nghệ thông tin</td>
+<td>7480201</td>
+
+<td>
+<button>Sửa</button>
+</td>
+
+<td>
+<button>Xóa</button>
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+
+</body>
+</html>

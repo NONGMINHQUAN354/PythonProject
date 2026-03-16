@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background: #2c3e50;
+    color: white;
+}
+
+.auth-area a {
+    color: white;
+    margin-left: 12px;
+    text-decoration: none;
+}
+
+.auth-area a:hover {
+    text-decoration: underline;
+}
